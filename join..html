@@ -1,0 +1,1370 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sofra-Style Navbar</title>
+  <link rel="stylesheet" href="style.css">
+
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+   <style>
+
+
+
+
+
+
+
+ body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: rgb(20, 30, 27);
+      padding: 15px 40px;
+    }
+
+    .logo {
+      color: #fff;
+      font-size: 28px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .nav-links a {
+      color: #fff;
+      margin-left: 150px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 90vh;
+    }
+
+    .hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: #fff;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 30px 40px;
+      border-radius: 10px;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      margin-bottom: 15px;
+      letter-spacing: 1px;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+body{
+    background: #fff;
+}
+.about{
+    padding: 80px 0;
+}
+
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center; 
+    gap: 60px;
+}
+
+.text{
+    flex: 1;
+}
+
+.label{
+    font-size: 14px;
+    color: #c58c4a;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.text h2{
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    color: #111;
+}
+
+.text p{
+    font-size: 16px;
+    line-height: 1.7;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+.btn{
+    display: inline-block;
+    padding: 14px 28px;
+    background: #c58c4a;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+
+.stats-section{
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px 80px;
+}
+
+.stat-box h3{
+    font-size: 56px;
+    font-weight: normal;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.stat-box p{
+    font-size: 15px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* RIGHT IMAGE */
+.images{
+    flex: 1;
+}
+
+.images img{
+    width: 100%;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px){
+    .container{
+        flex-direction: column;
+    }
+
+    .stats-section{
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+
+.why-choose{
+    display:flex;
+    padding:80px 60px;
+    gap:60px;
+    align-items:flex-start;
+}
+
+/* LEFT CONTENT */
+.left{
+    flex:1;
+}
+
+.left small{
+    color:#ff7a2f;
+    font-size:14px;
+    letter-spacing:1px;
+}
+
+.left h1{
+    font-size:64px;
+    font-weight:400;
+    line-height:1.1;
+    margin:20px 0 50px;
+}
+
+/* INFO CARDS */
+.info-box{
+    background:#fff;
+    border-radius:6px;
+    padding:24px 28px;
+    margin-bottom:25px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+
+.info-box h3{
+    font-size:24px;
+    font-weight:400;
+    margin:0;
+}
+
+.info-box img{
+    width:60px;
+    height:60px;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+/* RIGHT IMAGE */
+.right{
+    flex:1;
+    position:relative;
+}
+
+.right img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* ESTABLISHED BADGE */
+.badge{
+    position:absolute;
+    top:-20px;
+    left:20px;
+    background:#fff;
+    padding:30px 40px;
+    border:2px solid #ff7a2f;
+    text-align:center;
+}
+
+.badge p{
+    margin:0;
+    font-size:18px;
+}
+
+.badge h2{
+    margin:10px 0 0;
+    font-size:40px;
+    color:#ff7a2f;
+    font-weight:400;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .why-choose{
+        flex-direction:column;
+        padding:50px 20px;
+    }
+    .left h1{
+        font-size:42px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+    .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li {
+    cursor: pointer;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.menu-btn {
+    background-color: #d2a679;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 2px;
+}
+
+/* Categories Section */
+.mad {
+    background-color: #f5f1ea;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 80px 40px;
+}
+
+.mad1 {
+    text-align: center;
+    width: 260px;
+}
+
+.mad1 img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.mad1 h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.mad1 p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li {
+    cursor: pointer;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.menu-btn {
+    background-color: #d2a679;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 2px;
+}
+
+/* Categories Section */
+.mad {
+    background-color: #f5f1ea;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 80px 40px;
+}
+
+.mad1 {
+    text-align: center;
+    width: 260px;
+}
+
+.mad1 img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.mad1 h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.mad1 p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Georgia", serif;
+}
+
+.lila {
+    background: #0f0f0f;
+    color: #fff;
+}
+
+.lila1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.navbar nav a {
+    margin: 0 15px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.lila3 {
+    background: #c47a3c;
+    border: none;
+    padding: 10px 18px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.menu {
+    text-align: center;
+    padding: 80px 60px;
+}
+
+.subtitle {
+    color: #c47a3c;
+    margin-bottom: 10px;
+}
+
+.menu h1 {
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+.tabs button {
+    background: transparent;
+    border: 1px solid #444;
+    color: #fff;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.tabs .active {
+    border-color: #c47a3c;
+    color: #c47a3c;
+}
+
+.menu-content {
+    display: flex;
+    gap: 40px;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.menu-content img {
+    width: 40%;
+    border-radius: 10px;
+}
+
+.menu-items {
+    width: 60%;
+}
+
+.item {
+    margin-bottom: 25px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 15px;
+}
+
+.item h3 {
+    display: inline-block;
+}
+
+.item span {
+    float: right;
+    color: #c47a3c;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px;
+}
+
+.box {
+    border: 1px solid #c47a3c;
+    padding: 30px 40px;
+    text-align: center;
+    color: #c47a3c;
+    font-size: 32px;
+}
+
+.box span {
+    display: block;
+    font-size: 14px;
+    color: #fff;
+    margin-top: 10px;
+}
+
+/* EVENT */
+.event {
+    display: flex;
+    align-items: center;
+    padding: 80px 60px;
+    gap: 40px;
+}
+
+.event img {
+    width: 40%;
+}
+
+.event-text h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hours p {
+    margin: 10px 0;
+}
+
+.call span {
+    color: #c47a3c;
+}
+
+.lila3 {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #c47a3c;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+
+
+
+
+
+
+.testimonials {
+  padding: 80px 5%;
+  text-align: center;
+}
+
+.testimonials h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 56px;
+  color: #1c1c1c;
+  margin-bottom: 70px;
+  line-height: 1.2;
+}
+
+.testimonial-wrapper {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.testimonial-card {
+  position: relative;
+  background: linear-gradient(180deg, #0f1a1a, #162424);
+  padding: 40px;
+  width: 520px;
+  min-height: 300px;
+  text-align: left;
+}
+
+.quote-text {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile img {
+  width: 60px;
+  height: 60px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.profile h4 {
+  color: #ff7a1a;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.profile span {
+  font-size: 13px;
+  color: #cfcfcf;
+}
+
+.quote-mark {
+  position: absolute;
+  bottom: 20px;
+  right: 30px;
+  font-size: 120px;
+  color: rgba(255, 170, 90, 0.35);
+  font-family: 'Playfair Display', serif;
+}
+
+
+
+
+
+
+ .paramita{
+            width: 100%;
+            padding: 40px 0;
+            
+            margin-right: 150px;
+            justify-content: center;
+            float: left;
+            margin-left: 100px;
+           
+        }
+
+        .paramita7{
+            background: rgb(1, 60, 9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .paramita2{
+            background-color:rgb(1, 60, 9);
+             padding: 60px;
+             padding-left: 60px;
+            border-radius: 5px;
+        }
+        .paramita3{
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+
+        }
+        
+        .paramita4{
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        label{
+            color: #f48e0a;
+            margin-bottom: 8px;
+            font-size: 14px;
+
+        }
+        input{
+            padding: 12px;
+            background: transparent;
+            border: 1px solid #c58c4a;
+            color: #f48e0a;
+            outline: none;
+        }
+        input::placeholder{
+            color: #999;
+        }
+        input:focus{
+            border-color: #c58c4a;
+        }
+
+        .paramita6{
+            width: 100%;
+            padding: 14px;
+            background-color: chocolate;
+        }
+
+        .paramita1{
+            text-align: center;
+            margin-bottom: 50px;
+            color: #eb9f07;
+        }
+
+
+
+
+        
+            
+            .ram1{
+              
+                padding-left: 600px;
+                border: 200px;
+                margin-right:30px;
+                padding-bottom: 70px;
+                padding-top: 30px;
+                
+            }
+
+
+
+
+
+
+
+
+
+
+
+            /* Main Container */
+        .paramita15 {
+            min-height: 100vh;
+            padding: 60px 80px;
+            background: radial-gradient(circle at right, #132322, #0c1514);
+            position: relative;
+        }
+
+        /* Top Section */
+        .paramita16 {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .paramita17 {
+            max-width: 420px;
+            font-size: 28px;
+            font-weight: 300;
+            line-height: 1.4;
+        }
+
+        .paramita18 {
+            display: flex;
+            gap: 60px;
+        }
+
+        /* Info Blocks */
+        .paramita19 {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .paramita20 {
+            width: 50px;
+            height: 50px;
+            border-radius: 10px;
+            background-color: #ff8c2b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            color: #000;
+        }
+
+        .paramita21 h4 {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .paramita21 p {
+            font-size: 14px;
+            opacity: 0.85;
+        }
+
+        /* Big Text */
+        .paramita22 {
+            margin-top: 120px;
+            font-size: 260px;
+            font-weight: 800;
+            letter-spacing: 8px;
+            color: rgba(255, 255, 255, 0.12);
+            -webkit-text-stroke: 2px #ff8c2b;
+            text-align: center;
+        }
+        .paramita15,
+.paramita17,
+.paramita21 h4,
+.paramita21 p,
+.paramita23 {
+    color: #ffffff;
+}
+.paramita21 p {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+
+        /* Footer */
+        .paramita23 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 60px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        .paramita24 {
+            background-color: #c89b55;
+            color: #ffffff;
+            padding: 16px 28px;
+            font-weight: 600;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .paramita24:hover {
+            background-color: #e2b66f;
+        }
+
+        /* Framer Tag */
+        .paramita25 {
+            position: absolute;
+            bottom: 30px;
+            right: 30px;
+            background-color: #ffffff;
+            color: #000000;
+            padding: 6px 14px;
+            font-size: 12px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .paramita22 {
+                font-size: 150px;
+            }
+
+            .paramita16 {
+                flex-direction: column;
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .paramita15 {
+                padding: 40px 20px;
+            }
+
+            .paramita22 {
+                font-size: 100px;
+            }
+
+            .paramita18 {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+</style>
+</head>
+<body>
+    
+
+
+
+
+
+
+
+    <header class="navbar">
+  <a class="logo" href="#">Sofra</a>
+  <nav class="nav-links">
+    <a href="homepage.html">HOME</a>
+    <a href="about.html">ABOUT US</a>
+    <a href="chooseus.html">WHY CHOOSE</a>
+    <a href="reservation.html">BOOK A TABLE</a>
+    <a href="#">VIEW MENU</a>
+  </nav>
+</header>
+
+<!-- Hero Image with Text -->
+<div class="hero">
+  <img src="C:\Users\User\OneDrive\Pictures\Camera Roll\front page.jpeg" alt="Restaurant Image">
+
+  <div class="hero-text">
+    <h1>Savor Every Moment</h1>
+    <p>
+      Delight in flavours crafted to bring joy, comfort, and unforgettable
+      dining experiences every time.
+    </p>
+  </div>
+</div>
+
+
+
+ 
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+<section class="about">
+    <div class="container">
+
+        <!-- LEFT SIDE -->
+        <div class="text">
+            <div class="label">About</div>
+
+            <h2>Every Celebration Remarkable</h2>
+
+            <p>
+                At Sofra Restaurant, dining is more than just a meal—
+                it’s an experience of flavor, tradition, and hospitality.
+                Inspired by the rich heritage of culinary artistry, Sofra
+                brings together authentic recipes, fresh ingredients,
+                and modern presentation to create dishes that delight
+                every sense.
+            </p>
+
+            <a class="btn" href="#">Book Your Table</a>
+
+            <!-- STATS -->
+            <div class="stats-section">
+                <div class="stat-box">
+                    <h3>110+</h3>
+                    <p>Seasonal Delights to Enjoy<br>Fresh Flavors</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>120+</h3>
+                    <p>Healthy Choices with<br>Nutritious Options</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>30+</h3>
+                    <p>Years of Exceptional Dining<br>Experiences</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>100+</h3>
+                    <p>Outstanding Customers<br>Reviews</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE IMAGE -->
+        <div class="images">
+            <img src="C:\Users\User\OneDrive\Pictures\Screenshots\Screenshot 2026-01-04 172856.png" alt="Chef Image">
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Categories Section -->
+<section class="mad">
+    <div class="mad1">
+        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0" alt="Pasta">
+        <h3>Pasta & Noodles</h3>
+        <p>
+            An indulgent collection of Italian pastas and Asian noodles
+            with rich sauces.
+        </p>
+    </div>
+
+    <div class="mad1">
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c" alt="Desserts">
+        <h3>Desserts & Sweet</h3>
+        <p>
+            Indulge in irresistible cakes, pastries, and traditional sweets.
+        </p>
+    </div>
+
+    <div class="mad1">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="Burger">
+        <h3>Chef’s Specials</h3>
+        <p>
+            Exclusive dishes prepared with passion and creativity.
+        </p>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="why-choose">
+
+    <!-- LEFT -->
+    <div class="left">
+        <small>Why Choose Us?</small>
+
+        <h1>More Than Dining<br>It’s Sofra</h1>
+
+        <div class="info-box">
+            <h3>Fresh & Authentic<br>Ingredients</h3>
+            <img src="C:\Users\User\OneDrive\Pictures\Camera Roll\lunch.jpeg" alt="">
+        </div>
+
+        <div class="info-box">
+            <h3>Healthy & Flavorful<br>Options</h3>
+            <img src="C:\Users\User\OneDrive\Pictures\Camera Roll\mutton.jpeg" alt="">
+        </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+        <div class="badge">
+            <p>Established Since</p>
+            <h2>1970</h2>
+        </div>
+
+        <img src="C:\Users\User\OneDrive\Pictures\Camera Roll\brunch.jpeg" alt="Food">
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="lila1">
+    <div class="logo">Sofra</div>
+  
+
+</header>
+
+<section class="menu">
+    <p class="subtitle">Explore Menu Option</p>
+    <h1>Best Catering Menus</h1>
+
+    <div class="tabs">
+        <button class="active">Breakfast</button>
+        <a href="brunch.html"><button class="active">Brunch</button></a>
+        <a href="lunch.html"><button class="active">Lunch</button></a>
+        <a href="dinner.html"><button class="active">Dinner</button></a>
+    </div>
+
+    <div class="menu-content">
+        <img src="C:\Users\User\OneDrive\Pictures\Camera Roll\mutton.jpeg" alt="food">
+
+        <div class="menu-items">
+            <div class="item">
+                <h3>Garlic Butter Grilled Salmon</h3>
+                <span>$95.00</span>
+                <p>Tender salmon fillet, flame-grilled and brushed with garlic butter.</p>
+            </div>
+
+            <div class="item">
+                <h3>Tropical Coconut Chia Parfait</h3>
+                <span>$58.00</span>
+                <p>Layers of chia pudding, fresh mango, toasted coconut flakes.</p>
+            </div>
+
+            <div class="item">
+                <h3>Summer Garden Pesto Pasta</h3>
+                <span>$50.00</span>
+                <p>Al dente pasta tossed with basil pesto and cherry tomatoes.</p>
+            </div>
+
+            <div class="item">
+                <h3>Crispy Herb Chicken Supreme</h3>
+                <span>$48.00</span>
+                <p>Golden roasted chicken with crispy skin and herb glaze.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="box">2K<br><span>Our Daily Order</span></div>
+    <div class="box">15+<br><span>Specialist Chef</span></div>
+    <div class="box">150+<br><span>Our Menu Dish</span></div>
+    <div class="box">2K<br><span>Won Awards</span></div>
+</section>
+
+
+<section class="event">
+    <div class="event-text">
+        <h1>Planning a Party or<br>Special Event?</h1>
+
+        <div class="hours">
+            <p><strong>Monday - Saturday:</strong> 7.30 am – 10.30 pm</p>
+            <p><strong>Sunday:</strong> 7.30 am – 11.30 pm</p>
+            <p><strong>Happy Hour:</strong> 5.30 pm – 9.30 pm</p>
+        </div>
+
+        <p class="call">Just Call for Reservation <span>+01234 555 999</span></p>
+
+        <button class="book-btn">Book Your Table</button>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="dish">
+</section>
+
+
+
+
+
+
+
+
+
+
+<section class="testimonials">
+  <h1>What Our Guests<br>Are Saying</h1>
+
+  <div class="testimonial-wrapper">
+
+    <!-- Card 1 -->
+    <div class="testimonial-card">
+      <p class="quote-text">
+        “Sofra Restaurant never disappoints. From the attentive service to the fresh ingredients, every dish tells a story. The grilled salmon is a must-try!”
+      </p>
+
+      <div class="profile">
+        <img src="https://i.pravatar.cc/100?img=47" alt="profile">
+        <div>
+          <h4>Ronald Richards</h4>
+          <span>CEO, Onelay Group</span>
+        </div>
+      </div>
+
+      <div class="quote-mark">”</div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="testimonial-card">
+      <p class="quote-text">
+        “Dining at Sofra is always a treat. The flavors are authentic, the presentation is beautiful, and the atmosphere feels like home.”
+      </p>
+
+      <div class="profile">
+        <img src="https://i.pravatar.cc/100?img=12" alt="profile">
+        <div>
+          <h4>Ralph Edwards</h4>
+          <span>CTO, Morlex Group</span>
+        </div>
+      </div>
+
+      <div class="quote-mark">”</div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="paramita">
+    <div class="paramita1">
+        <p>Book Your Table</p>
+        <h1>Make A Reservation</h1>
+    </div>
+    <form class="paramita2">
+
+        <div class="paramita3">
+            <div class="paramita4">
+                <label>Booking Name</label>
+                <input type="text" placeholder="Enter Your Name">
+            </div>
+            <div class="paramita4">
+                <label>Phone Number</label>
+                <input type="text" placeholder="Enter Your Phone Number">
+            </div>
+        </div>
+
+        <div class="paramita3">
+            <div class="paramita4">
+                <label>Date</label>
+                <input type="date">
+            </div>
+            <div class="paramita4">
+                <label>Time</label>
+                <input type="time">
+            </div>
+        </div>
+
+        <div class="paramita5">
+            <div class="paramita4">
+                <label>Person of Number</label>
+                <input type="number" value="1" min="1">
+            </div>
+        </div>
+
+        <button type="submit" class="paramita6">BOOK YOUR TABLE</button>
+
+    </form>
+</div>
+
+
+
+
+
+        <div class="ram1">
+        Contact with us if you face problem:
+        <br>
+        Name <input type="text">
+        <br>
+        <br>
+        email <input type="text">
+        <br>
+        <br>
+        phone <input type="text">
+        <br> 
+        
+        
+        </div>
+
+
+
+
+
+
+        
+
+        <div class="paramita15">
+
+    <!-- Top Section -->
+    <div class="paramita16">
+
+        <div class="paramita17">
+            Plan Ahead — Book a Table <br>
+            at Sofra Restaurant
+        </div>
+
+        <div class="paramita18">
+
+            <div class="paramita19">
+                <div class="paramita20">📍</div>
+                <div class="paramita21">
+                    <h4>Location</h4>
+                    <p>CENTRAL BUS STAND, CONTAI</p>
+                </div>
+            </div>
+
+            <div class="paramita19">
+                <div class="paramita20">📞</div>
+                <div class="paramita21">
+                    <h4>Phone No</h4>
+                    <p>8509148689 </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Brand Name -->
+    <div class="paramita22">SOFRA</div>
+
+    <!-- Footer -->
+    <div class="paramita23">
+        <div>© Contact Us</div>
+        
+    </div>
+
+
+</div>
+</body>
+</html>
